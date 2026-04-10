@@ -131,20 +131,97 @@ body {
 
 /* media queries */
 
+/* Large desktop (> 1200px) - default styles above handle this */
 
+/* Small desktop / large tablet landscape (1024px - 1200px) */
+@media (max-width: 1200px) {
+    .instagram-wrapper {
+        width: 75%;
+    }
+
+    .instagram-phone img {
+        height: 42rem;
+    }
+}
+
+/* Tablet (768px - 1024px) */
 @media (max-width: 1024px) {
     .instagram-wrapper {
         width: 90%;
     }
+
+    .instagram-phone img {
+        height: 36rem;
+    }
+
+    .instagram-continue {
+        min-height: 30rem;
+    }
+
+    .group:nth-child(1) {
+        min-height: 17rem;
+    }
+
+    .app-download {
+        height: 2.5rem;
+        width: 8rem;
+    }
 }
 
+/* Small tablet / large mobile (650px - 768px) */
+@media (max-width: 768px) {
+    .instagram-wrapper {
+        flex-direction: column;
+        justify-content: center;
+        width: 85%;
+        gap: 1.5rem;
+        padding: 2rem 0;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .instagram-phone {
+        width: 100%;
+    }
+
+    .instagram-phone img {
+        height: 24rem;
+    }
+
+    .instagram-continue {
+        width: 80%;
+        min-height: auto;
+        gap: 0.75rem;
+    }
+
+    .group:nth-child(1) {
+        min-height: 15rem;
+    }
+
+    .instagram-login {
+        padding: 10px 24px;
+        font-size: 15px;
+    }
+
+    .get-app {
+        font-size: 15px;
+    }
+}
+
+/* Mobile (< 650px) */
 @media (max-width: 650px) {
     body {
         background-color: #ffffff;
     }
 
     .instagram-wrapper {
-        width: 80%;
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+        padding: 1.5rem 1rem;
+        gap: 1rem;
+        height: auto;
+        min-height: 100vh;
     }
 
     .instagram-phone {
@@ -153,9 +230,88 @@ body {
 
     .instagram-continue {
         width: 100%;
+        min-height: auto;
+        gap: 0.75rem;
     }
-    
+
     .group {
         border: 1px solid transparent;
+        padding: 1rem 0.5rem;
+    }
+
+    .group:nth-child(1) {
+        min-height: auto;
+        gap: 0.75rem;
+    }
+
+    .instagram-logo {
+        height: 2.5rem;
+    }
+
+    .profile-photo img {
+        height: 5rem;
+    }
+
+    .instagram-login {
+        padding: 10px 24px;
+        font-size: 15px;
+        width: 80%;
+        text-align: center;
+        border-radius: 8px;
+    }
+
+    .instagram-logout {
+        font-size: 13px;
+    }
+
+    .not-account {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    .get-the-app {
+        padding: 0.8rem 0;
+    }
+
+    .get-app {
+        font-size: 14px;
+        margin-bottom: 0.5rem;
+    }
+
+    .download {
+        padding: 0.5rem;
+    }
+
+    .app-download {
+        height: 2.5rem;
+        width: 8.5rem;
+    }
+}
+
+/* Small mobile (< 400px) */
+@media (max-width: 400px) {
+    .instagram-wrapper {
+        padding: 1rem 0.5rem;
+    }
+
+    .instagram-login {
+        width: 90%;
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    .profile-photo img {
+        height: 4.5rem;
+    }
+
+    .download {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: center;
+    }
+
+    .app-download {
+        height: 2.5rem;
+        width: 10rem;
     }
 }
